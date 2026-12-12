@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-12T12:08:07Z",
+ "generated": "2026-12-12T21:54:00Z",
  "mods": {
   "Dittobyte__modtopia__auto-run-v": {
    "up": 5,
@@ -43,7 +43,7 @@
    "down": 0
   },
   "Dittobyte__modtopia__instant-text-v": {
-   "up": 12,
+   "up": 13,
    "down": 0
   },
   "Dittobyte__modtopia__photo-mode-v": {
