@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-14T01:39:44Z",
+ "generated": "2026-12-14T13:31:31Z",
  "mods": {
   "Dittobyte__modtopia__auto-run-v": {
    "up": 6,
@@ -35,7 +35,7 @@
    "down": 0
   },
   "Dittobyte__modtopia__discord-status-v": {
-   "up": 7,
+   "up": 8,
    "down": 0
   },
   "Dittobyte__modtopia__gathering-boost-v": {
@@ -75,11 +75,11 @@
    "down": 0
   },
   "cycalo__Pokopia-Editor__recompia_play_as_pokemon": {
-   "up": 17,
+   "up": 16,
    "down": 1
   },
   "cycalo__Pokopia-Editor__recompia_unlimited_crafting_storage_range": {
-   "up": 24,
+   "up": 23,
    "down": 0
   },
   "imhlq__pokopia-block-lens": {
