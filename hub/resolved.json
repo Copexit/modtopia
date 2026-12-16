@@ -1,13 +1,13 @@
 {
   "schema": 2,
-  "generated": "2026-12-15T03:35:48Z",
+  "generated": "2026-12-16T01:15:34Z",
   "mods": [
     {
       "repo": "cycalo/Pokopia-Editor",
       "key": "cycalo__Pokopia-Editor__recompia_play_as_pokemon",
       "id": "play_as_pokemon",
       "name": "Play as Pokemon",
-      "version": "1.9.6",
+      "version": "1.9.8",
       "description": "Play as any Pokémon: fly, swim, emote, use its ability. ZL + L3 or F4: transform and back. ZL + R3 or F3: Pokémon list. D-pad Down: emotes.",
       "authors": [
         "cycalo"
@@ -29,16 +29,16 @@
       ],
       "network": [],
       "conflicts": [],
-      "tag": "v1.13.0",
-      "published": "2026-12-14T23:06:08Z",
+      "tag": "v1.13.1",
+      "published": "2026-12-15T15:35:14Z",
       "download": {
-        "url": "https://github.com/cycalo/Pokopia-Editor/releases/download/v1.13.0/recompia_play_as_pokemon-1.9.6.pkmod",
-        "file": "recompia_play_as_pokemon-1.9.6.pkmod",
-        "size": 240718,
-        "sha256": "3e9d11722729c1f5d55e976564467f39c6a5edd19394ac54f9c6968b50d9a702"
+        "url": "https://github.com/cycalo/Pokopia-Editor/releases/download/v1.13.1/recompia_play_as_pokemon-1.9.8.pkmod",
+        "file": "recompia_play_as_pokemon-1.9.8.pkmod",
+        "size": 242010,
+        "sha256": "dcb0e551fdcafbb4edcabfd22cc7787ad40f7d245897a85a7745e4175d385474"
       },
       "source": "https://github.com/cycalo/Pokopia-Editor",
-      "page": "https://github.com/cycalo/Pokopia-Editor/releases/tag/v1.13.0",
+      "page": "https://github.com/cycalo/Pokopia-Editor/releases/tag/v1.13.1",
       "warnings": [
         "native_code",
         "replaces_functions"
@@ -72,16 +72,16 @@
       ],
       "network": [],
       "conflicts": [],
-      "tag": "v1.13.0",
-      "published": "2026-12-14T23:06:08Z",
+      "tag": "v1.13.1",
+      "published": "2026-12-15T15:35:14Z",
       "download": {
-        "url": "https://github.com/cycalo/Pokopia-Editor/releases/download/v1.13.0/recompia_unlimited_crafting_storage_range-1.2.0.pkmod",
+        "url": "https://github.com/cycalo/Pokopia-Editor/releases/download/v1.13.1/recompia_unlimited_crafting_storage_range-1.2.0.pkmod",
         "file": "recompia_unlimited_crafting_storage_range-1.2.0.pkmod",
         "size": 120078,
         "sha256": "6ff0e954e0bfee8946f286a4739fb3cf3a6d4505dd7f482f419afa76c8e18576"
       },
       "source": "https://github.com/cycalo/Pokopia-Editor",
-      "page": "https://github.com/cycalo/Pokopia-Editor/releases/tag/v1.13.0",
+      "page": "https://github.com/cycalo/Pokopia-Editor/releases/tag/v1.13.1",
       "warnings": [
         "native_code",
         "replaces_functions"
@@ -1027,6 +1027,50 @@
       },
       "source": "https://github.com/imhlq/pokopia-pace",
       "page": "https://github.com/imhlq/pokopia-pace/releases/tag/v1.6.4",
+      "warnings": [
+        "native_code",
+        "replaces_functions",
+        "new_repo"
+      ],
+      "status": "ok"
+    },
+    {
+      "repo": "LeinHeart/pokocraft",
+      "key": "LeinHeart__pokocraft",
+      "id": "pokocraft_updated_by_leinheart1688",
+      "name": "PokoCraft",
+      "version": "1.0.3a",
+      "description": "Crafting never consumes materials, and can optionally work with an empty bag. Code mod, no game files included.",
+      "authors": [
+        "MelianLuthien",
+        "Leinheart1688"
+      ],
+      "license": "MIT",
+      "game": [
+        "3.0.0",
+        "2.0.1"
+      ],
+      "needs": ">=0.6.0 <1.0.0",
+      "scope": "all",
+      "tags": [
+        "cheat"
+      ],
+      "affects": "gameplay",
+      "platforms": [
+        "windows-x64"
+      ],
+      "network": [],
+      "conflicts": [],
+      "tag": "update-1.0.3a",
+      "published": "2026-12-16T01:13:47Z",
+      "download": {
+        "url": "https://github.com/LeinHeart/pokocraft/releases/download/update-1.0.3a/pokocraft-1.0.3a.pkmod",
+        "file": "pokocraft-1.0.3a.pkmod",
+        "size": 113512,
+        "sha256": "847224f5db853b5300b080c934a57655c59450f93a256aa90f824433f4854afe"
+      },
+      "source": "https://github.com/LeinHeart/pokocraft",
+      "page": "https://github.com/LeinHeart/pokocraft/releases/tag/update-1.0.3a",
       "warnings": [
         "native_code",
         "replaces_functions",
