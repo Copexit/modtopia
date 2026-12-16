@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-16T20:44:38Z",
+ "generated": "2026-12-16T22:44:31Z",
  "mods": {
   "Dittobyte__modtopia__auto-run-v": {
    "up": 6,
@@ -72,7 +72,7 @@
   },
   "LeinHeart__Personal-Cheat": {
    "up": 1,
-   "down": 2
+   "down": 3
   },
   "LeinHeart__pokocraft": {
    "up": 2,
@@ -83,7 +83,7 @@
    "down": 0
   },
   "Tamax71__PokoBuild": {
-   "up": 0,
+   "up": 1,
    "down": 1
   },
   "cycalo__Pokopia-Editor__recompia_play_as_pokemon": {
@@ -91,7 +91,7 @@
    "down": 1
   },
   "cycalo__Pokopia-Editor__recompia_unlimited_crafting_storage_range": {
-   "up": 33,
+   "up": 34,
    "down": 0
   },
   "imhlq__pokopia-block-lens": {
