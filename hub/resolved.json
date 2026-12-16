@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated": "2026-12-16T01:15:34Z",
+  "generated": "2026-12-16T01:24:43Z",
   "mods": [
     {
       "repo": "cycalo/Pokopia-Editor",
@@ -1027,6 +1027,51 @@
       },
       "source": "https://github.com/imhlq/pokopia-pace",
       "page": "https://github.com/imhlq/pokopia-pace/releases/tag/v1.6.4",
+      "warnings": [
+        "native_code",
+        "replaces_functions",
+        "new_repo"
+      ],
+      "status": "ok"
+    },
+    {
+      "repo": "LeinHeart/Personal-Cheat",
+      "key": "LeinHeart__Personal-Cheat",
+      "id": "personal_cheats_update_by_leinheart1688",
+      "name": "Personal Cheats",
+      "version": "3.0.0a",
+      "description": "Add 1,000 Life Coins with F5, refill bag stacks, and choose the Water Gun area. Single-player only.",
+      "authors": [
+        "Doker",
+        "Leinheart1688"
+      ],
+      "license": "MIT",
+      "game": [
+        "3.0.0"
+      ],
+      "needs": ">=0.2.0 <1.0.0",
+      "scope": "all",
+      "tags": [
+        "gameplay"
+      ],
+      "affects": "gameplay",
+      "platforms": [
+        "windows-x64",
+        "linux-x64",
+        "macos-arm64"
+      ],
+      "network": [],
+      "conflicts": [],
+      "tag": "update-3.0.0a",
+      "published": "2026-12-16T01:23:29Z",
+      "download": {
+        "url": "https://github.com/LeinHeart/Personal-Cheat/releases/download/update-3.0.0a/personal_cheats_update_by_leinheart1688-3.0.0a-windows-x64.pkmod",
+        "file": "personal_cheats_update_by_leinheart1688-3.0.0a-windows-x64.pkmod",
+        "size": 73037,
+        "sha256": "ebc5ee9a22f4aee10afa510f700064aeba418bae093a8fd7a2bb8d5976540fc3"
+      },
+      "source": "https://github.com/LeinHeart/Personal-Cheat",
+      "page": "https://github.com/LeinHeart/Personal-Cheat/releases/tag/update-3.0.0a",
       "warnings": [
         "native_code",
         "replaces_functions",
