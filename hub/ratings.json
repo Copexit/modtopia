@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-16T16:44:07Z",
+ "generated": "2026-12-16T17:57:24Z",
  "mods": {
   "Dittobyte__modtopia__auto-run-v": {
    "up": 6,
@@ -81,6 +81,10 @@
   "MelianLuthien__pokocraft": {
    "up": 4,
    "down": 0
+  },
+  "Tamax71__PokoBuild": {
+   "up": 0,
+   "down": 1
   },
   "cycalo__Pokopia-Editor__recompia_play_as_pokemon": {
    "up": 25,
