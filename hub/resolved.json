@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated": "2026-12-16T16:44:50Z",
+  "generated": "2026-12-17T05:54:22Z",
   "mods": [
     {
       "repo": "cycalo/Pokopia-Editor",
@@ -1085,7 +1085,7 @@
       "key": "LeinHeart__Personal-Cheat",
       "id": "personal_cheats_update_by_leinheart1688",
       "name": "Personal Cheats",
-      "version": "3.0.0a",
+      "version": "3.0.1",
       "description": "Add 1,000 Life Coins with F5, refill bag stacks, and choose the Water Gun area. Single-player only.",
       "authors": [
         "Doker",
@@ -1108,16 +1108,16 @@
       ],
       "network": [],
       "conflicts": [],
-      "tag": "update-3.0.0a",
-      "published": "2026-12-16T01:23:29Z",
+      "tag": "update-3.0.1",
+      "published": "2026-12-17T02:28:53Z",
       "download": {
-        "url": "https://github.com/LeinHeart/Personal-Cheat/releases/download/update-3.0.0a/personal_cheats_update_by_leinheart1688-3.0.0a-windows-x64.pkmod",
-        "file": "personal_cheats_update_by_leinheart1688-3.0.0a-windows-x64.pkmod",
+        "url": "https://github.com/LeinHeart/Personal-Cheat/releases/download/update-3.0.1/personal_cheats_update_by_leinheart1688-3.0.1-windows-x64.pkmod",
+        "file": "personal_cheats_update_by_leinheart1688-3.0.1-windows-x64.pkmod",
         "size": 73037,
-        "sha256": "ebc5ee9a22f4aee10afa510f700064aeba418bae093a8fd7a2bb8d5976540fc3"
+        "sha256": "bb5508454679aad09bfc8108347aedbeb4249ac9dcc519abd69c25081dd6f3fc"
       },
       "source": "https://github.com/LeinHeart/Personal-Cheat",
-      "page": "https://github.com/LeinHeart/Personal-Cheat/releases/tag/update-3.0.0a",
+      "page": "https://github.com/LeinHeart/Personal-Cheat/releases/tag/update-3.0.1",
       "warnings": [
         "native_code",
         "replaces_functions",
@@ -1130,7 +1130,7 @@
       "key": "LeinHeart__pokocraft",
       "id": "pokocraft_updated_by_leinheart1688",
       "name": "PokoCraft",
-      "version": "1.0.3a",
+      "version": "1.0.4",
       "description": "Crafting never consumes materials, and can optionally work with an empty bag. Code mod, no game files included.",
       "authors": [
         "MelianLuthien",
@@ -1152,16 +1152,16 @@
       ],
       "network": [],
       "conflicts": [],
-      "tag": "update-1.0.3a",
-      "published": "2026-12-16T01:13:47Z",
+      "tag": "update-1.0.4",
+      "published": "2026-12-17T02:26:29Z",
       "download": {
-        "url": "https://github.com/LeinHeart/pokocraft/releases/download/update-1.0.3a/pokocraft-1.0.3a.pkmod",
-        "file": "pokocraft-1.0.3a.pkmod",
-        "size": 113512,
-        "sha256": "847224f5db853b5300b080c934a57655c59450f93a256aa90f824433f4854afe"
+        "url": "https://github.com/LeinHeart/pokocraft/releases/download/update-1.0.4/pokocraft-1.0.4.pkmod",
+        "file": "pokocraft-1.0.4.pkmod",
+        "size": 113513,
+        "sha256": "b7243fdd047d82b365ba217b7b9c1d2b8bd859db69e0b8872009c131f902bd46"
       },
       "source": "https://github.com/LeinHeart/pokocraft",
-      "page": "https://github.com/LeinHeart/pokocraft/releases/tag/update-1.0.3a",
+      "page": "https://github.com/LeinHeart/pokocraft/releases/tag/update-1.0.4",
       "warnings": [
         "native_code",
         "replaces_functions",
