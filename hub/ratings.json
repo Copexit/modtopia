@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-16T23:41:18Z",
+ "generated": "2026-12-17T00:22:19Z",
  "mods": {
   "Dittobyte__modtopia__auto-run-v": {
    "up": 6,
@@ -67,6 +67,10 @@
    "down": 0
   },
   "Dittobyte__modtopia__your-own-music-v": {
+   "up": 1,
+   "down": 0
+  },
+  "John1740__modtopia-minimap": {
    "up": 1,
    "down": 0
   },
