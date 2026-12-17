@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated": "2026-12-17T13:08:19Z",
+  "generated": "2026-12-17T21:09:44Z",
   "mods": [
     {
       "repo": "cycalo/Pokopia-Editor",
@@ -1250,6 +1250,51 @@
       },
       "source": "https://github.com/omarbenjdida97/bigger_portal_pod",
       "page": "https://github.com/omarbenjdida97/bigger_portal_pod/releases/tag/v2.0.1",
+      "warnings": [
+        "native_code",
+        "replaces_functions",
+        "new_repo"
+      ],
+      "status": "ok"
+    },
+    {
+      "repo": "omarbenjdida97/bigger_stacks",
+      "key": "omarbenjdida97__bigger_stacks",
+      "id": "bigger_stacks_3.0.0",
+      "name": "Bigger Stacks",
+      "version": "1.0.1",
+      "description": "More of an item in one slot of your bag and boxes, up to 255 (the most the save can hold). Before you remove this mod, split stacks that are larger than the game's own size.",
+      "authors": [
+        "The Modtopia contributors, Updated by Masoreshi"
+      ],
+      "license": "MIT",
+      "game": [
+        "2.0.1",
+        "3.0.0"
+      ],
+      "needs": ">=0.1.0 <1.0.0",
+      "scope": "all",
+      "tags": [
+        "gameplay"
+      ],
+      "affects": "gameplay",
+      "platforms": [
+        "windows-x64",
+        "linux-x64",
+        "macos-arm64"
+      ],
+      "network": [],
+      "conflicts": [],
+      "tag": "v1.0.2",
+      "published": "2026-12-17T20:57:49Z",
+      "download": {
+        "url": "https://github.com/omarbenjdida97/bigger_stacks/releases/download/v1.0.2/bigger_stacks-1.0.2.pkmod",
+        "file": "bigger_stacks-1.0.2.pkmod",
+        "size": 9642,
+        "sha256": "2739844935ef8ee0bfb922c82229ae67871b4a5161a85b26971f30d8a6500d7b"
+      },
+      "source": "https://github.com/omarbenjdida97/bigger_stacks",
+      "page": "https://github.com/omarbenjdida97/bigger_stacks/releases/tag/v1.0.2",
       "warnings": [
         "native_code",
         "replaces_functions",
