@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-17T20:41:12Z",
+ "generated": "2026-12-18T01:15:43Z",
  "mods": {
   "Dittobyte__modtopia__auto-run-v": {
    "up": 6,
@@ -76,7 +76,7 @@
   },
   "LeinHeart__Personal-Cheat": {
    "up": 1,
-   "down": 9
+   "down": 10
   },
   "LeinHeart__pokocraft": {
    "up": 2,
@@ -96,7 +96,7 @@
   },
   "cycalo__Pokopia-Editor__recompia_unlimited_crafting_storage_range": {
    "up": 37,
-   "down": 2
+   "down": 3
   },
   "imhlq__pokopia-block-lens": {
    "up": 3,
@@ -109,6 +109,10 @@
   "omarbenjdida97__bigger_portal_pod": {
    "up": 21,
    "down": 3
+  },
+  "omarbenjdida97__bigger_stacks": {
+   "up": 1,
+   "down": 0
   },
   "tenn6871__poch": {
    "up": 9,
