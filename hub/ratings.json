@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-18T12:29:10Z",
+ "generated": "2026-12-18T12:29:35Z",
  "mods": {
   "Dittobyte__modtopia__auto-run-v": {
    "up": 6,
@@ -79,7 +79,7 @@
    "down": 10
   },
   "LeinHeart__pokocraft": {
-   "up": 2,
+   "up": 3,
    "down": 3
   },
   "MelianLuthien__pokocraft": {
@@ -87,7 +87,7 @@
    "down": 0
   },
   "Tamax71__PokoBuild": {
-   "up": 2,
+   "up": 3,
    "down": 0
   },
   "cycalo__Pokopia-Editor__recompia_play_as_pokemon": {
@@ -107,11 +107,11 @@
    "down": 0
   },
   "omarbenjdida97__bigger_portal_pod": {
-   "up": 22,
+   "up": 23,
    "down": 3
   },
   "omarbenjdida97__bigger_stacks": {
-   "up": 2,
+   "up": 3,
    "down": 0
   },
   "tenn6871__poch": {
